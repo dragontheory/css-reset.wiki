@@ -1,6 +1,4 @@
-# A (more) Modern CSS Reset
-
-## Breakdown
+# Breakdown
 
 [https://piccalil.li/blog/a-more-modern-css-reset/](https://piccalil.li/blog/a-more-modern-css-reset/)
 
