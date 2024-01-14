@@ -76,5 +76,33 @@ Like media queries, you can combine tests with `and` as well as `or`, and negate
 }
 ```
 
+## Limitations of `@supports`
+
+A significant limitation of `@supports` is that it currently cannot test for at-rules, meaning it cannot detect support of `@container` (container queries), `@layer` (cascade layers), and others. This lack of detection is problematic because at-rules typically greatly impact how you write and structure your CSS.
+
+Additionally, there can be issues testing for partial implementations.
+
+As an example of failure for partial implementations, a recent addition to CSS is the `:has()` selector. Unfortunately, the implementation at the time of writing in Firefox 112 may return a false positive when testing relational selectors with `:has()` like `li:has(+ )`. This is false because the partial implementation only supports more direct selectors like `li:has(a)`.
+
+```css
+/* This should fail in Firefox 112 */
+@supports selector(li:has(+ *)) {
+  /* It may not fail, so the body becomes red */
+  body {
+    background: red;
+  }
+
+  /* This rule does fail to apply */
+  li:has(+ *) {
+    background: green;
+  }
+}
+```
+>
+> When using `@supports`, be sure to test the outcome in multiple browsers to ensure your styles apply with the result you intended.
+>
+
+Also be aware that testing your condition with `@supports` requires `@supports` itself to be supported! In other words, check the support of the feature you're testing for and `@supports` to ensure you're not creating a condition that wouldn't actually have the chance to fail due to `@supports` being ignored if it's unsupported.
+
 
 
