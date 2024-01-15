@@ -189,33 +189,55 @@ Like it. Browsers butt targets too high. The `ex` unit is showing off a little l
 
 ---
 
-### 5 RESPONSES TO “BEING PICKY ABOUT A CSS RESET FOR FUN & PLEASURE”
+### 5 Responses to “Being Picky About A CSS Reset for Fun & Pleasure”
 
 [KEV BONETT](http://basher.biz/) 10/04/2023 AT 12:25 AM
 
-> &nbsp;
 > ```css
 > a:not([class]) {
 > text-decoration-skip-ink: auto;
 > color: currentColor;
 > }
-
 > ```
-> &nbsp;
+>
 > I also leave out `text-decoration-skip-ink` as it’s the default.<br />
-> And I use `inherit` rather than `currentColor`. Can’t fathom what the difference is, if any.
-
-> &nbsp;
-> ```css
+And I use `inherit` rather than `currentColor`. Can’t fathom what the difference is, if any.
+>
+> ```css 
 > input,
 > button,
 > textarea,
 > select {
 > font: inherit;
 > }
-
 > ```
-> &nbsp;
+>
 > I’ve added datalist to this, as per [Adrian Roselli’s suggestion](https://adrianroselli.com/2023/06/under-engineered-comboboxen.html#Styling).
-> &nbsp;
 
+---
+
+ADAM OVERSTREET 10/11/2023 at 12:50 PM
+
+> Chris Coyier,
+> 1) What are your thoughts about adding fluid images to the css reset?
+[https://css-tricks.com/barebones-css-for-fluid-images/](https://css-tricks.com/barebones-css-for-fluid-images/)
+> 
+> 2) And what about adding this to the css reset for accessibility?
+> 
+> ```css
+> /* Remove all animations and transitions for people that prefer not to see them */
+> @media (prefers-reduced-motion: reduce) {
+>   *,
+>   *::before,
+>   *::after {
+>     animation-duration: 0.01ms !important;
+>     animation-iteration-count: 1 !important;
+>     transition-duration: 0.01ms !important;
+>     scroll-behavior: auto !important;
+>   }
+> 
+>   html {
+>     scroll-behavior: initial;
+>   }
+> }
+> ```
