@@ -268,6 +268,7 @@ This rule will prevent that image from growing beyond its container, which feels
 input, button, textarea, select {
   font: inherit;
 }
+```
 
 Here's another weird thing: by default, buttons and inputs don't inherit typographical styles from their parents. Instead, they have their own weird styles.
 
