@@ -241,3 +241,6 @@ ADAM OVERSTREET 10/11/2023 at 12:50 PM
 >   }
 > }
 > ```
+> [CHRIS COYIER](https://chriscoyier.net/) 10/11/2023 at 2:08 PM
+> >
+> > I think they are both fine ideas for a reset.
