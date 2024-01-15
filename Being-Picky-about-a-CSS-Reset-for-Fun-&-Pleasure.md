@@ -244,3 +244,14 @@ ADAM OVERSTREET 10/11/2023 at 12:50 PM
 > [CHRIS COYIER](https://chriscoyier.net/) 10/11/2023 at 2:08 PM
 > >
 > > I think they are both fine ideas for a reset.
+
+---
+
+DOUG[11/02/2023 AT 9:20 AM](https://chriscoyier.net/2023/10/03/being-picky-about-a-css-reset-for-fun-pleasure/#comment-54688)
+
+> Why set `line-height`s at `1.1`? Why not `1.0` or `1.25`? Assuming a `16px` base size, `1.25` gives the non-headings a `20px` line height. `1.1` pretty much makes vertical rhythm impossible with sub-pixel values.
+> 
+> [CHRIS COYIER](https://chriscoyier.net/) 11/02/2023 at 10:13 AM
+> >
+> > Do it! Seems smart.
+
